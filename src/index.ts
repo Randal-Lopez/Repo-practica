@@ -280,3 +280,10 @@ const app = new calculadora(0,0,0);
 app.iniciar();
 
 
+
+
+
+//Aca ya estan los cambios de el archivo
+
+
+
